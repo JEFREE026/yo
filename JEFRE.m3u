@@ -1,0 +1,24 @@
+#EXTINF:-1,ESPN HD
+http://190.61.101.11:7050/play/a09k/index.m3u8?hls
+#EXTINF:-1,ESPN2
+http://190.61.101.11:7050/play/a05c/index.m3u8?hls
+#EXTINF:-1,ESPN3
+http://190.61.101.11:7050/play/a05d/index.m3u8?hls
+#EXTINF:-1,ESPN 4 HD
+http://190.61.101.11:7050/play/a08p/index.m3u8?hls
+#EXTINF:-1,ESPN 5 HD
+http://190.61.101.11:7050/play/a06j/index.m3u8?hls
+#EXTINF:-1,ESPN 6 HD
+http://190.61.101.11:7050/play/a05e/index.m3u8?hls
+#EXTINF:-1,ESPN Premium
+http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
+#EXTINF:-1,ESPN 7
+http://205.235.6.29:8000/play/a0zv/index.m3u8?hls
+#EXTINF:-1,ESPN 3 HD
+http://181.225.73.159:8000/play/a03f/index.m3u8
+#EXTINF:-1,ESPN 6
+http://186.148.196.100:8000/play/a02q
+#EXTINF:-1,ESPN Premium HD
+http://181.119.84.106:8000/play/a0qw/index.m3u8
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Geo-bloqueado]
+https://guastream.com:3172/stream/play.m3u8
